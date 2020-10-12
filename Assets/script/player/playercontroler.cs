@@ -5,6 +5,8 @@ using UnityEngine;
 public class playercontroler : MonoBehaviour
 {
     public float moveSpeed;
+    public LayerMask solidObjetsLayer;
+
 
     private bool isMoving;
     private Vector2 input;
@@ -34,6 +36,7 @@ public class playercontroler : MonoBehaviour
                 var targetPos = transform.position;
                 targetPos.x += input.x;
                 targetPos.y += input.y;
+                if(IsWalkable(targetPos))
 
                 StartCoroutine(Move(targetPos));
             }
@@ -54,5 +57,13 @@ public class playercontroler : MonoBehaviour
         transform.position = targetPos;
 
         isMoving = false;
+    }
+    private bool IsWalkable(Vector3 targetPos)
+    {
+        if(Physics2D.OverlapCircle(targetPos, 0.1f, solidObjetsLayer) != null)
+        {
+            return false;
+        }
+        return true;
     }
   }  

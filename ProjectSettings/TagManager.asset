@@ -13,7 +13,7 @@ TagManager:
   - UI
   - 
   - 
-  - 
+  - SolidObjects
   - 
   - 
   - 
@@ -43,6 +43,9 @@ TagManager:
     locked: 0
   - name: background
     uniqueID: 472267957
+    locked: 0
+  - name: Forground
+    uniqueID: 3327999919
     locked: 0
   - name: player
     uniqueID: 2420407363
