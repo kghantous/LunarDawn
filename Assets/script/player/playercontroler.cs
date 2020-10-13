@@ -6,7 +6,7 @@ public class playercontroler : MonoBehaviour
 {
     public float moveSpeed;
     public LayerMask solidObjetsLayer;
-
+    public LayerMask grassLayer;
 
     private bool isMoving;
     private Vector2 input;
@@ -58,6 +58,8 @@ public class playercontroler : MonoBehaviour
         transform.position = targetPos;
 
         isMoving = false;
+
+        CheakForEncounter();
     }
     private bool IsWalkable(Vector3 targetPos)
     {
@@ -67,4 +69,16 @@ public class playercontroler : MonoBehaviour
         }
         return true;
     }
+    private void CheakForEncounter()
+    {
+        if (Physics2D.OverlapCircle(transform.position, 0.1f, grassLayer) != null)
+        {
+            if (Random.Range(1, 101) < 10)
+            {
+                Debug.Log("Encountered a wild pokemon");
+            }
+
+        }
+    }
+
   }  
