@@ -63,7 +63,7 @@ public class playercontroler : MonoBehaviour
     }
     private bool IsWalkable(Vector3 targetPos)
     {
-        if(Physics2D.OverlapCircle(targetPos, 0.1f, solidObjetsLayer) != null)
+        if(Physics2D.OverlapCircle(targetPos, 0.005f, solidObjetsLayer) != null)
         {
             return false;
         }
