@@ -18,6 +18,7 @@ public class playercontroler : MonoBehaviour
         animator = GetComponent<Animator>();
     }
 
+   
     private void Update()
     {
         if (!isMoving)
@@ -43,8 +44,11 @@ public class playercontroler : MonoBehaviour
             }
         }
 
-        animator.SetBool("isMoving", isMoving);
+        animator.SetBool("Is moving", isMoving);
     }
+
+   
+
 
     IEnumerator Move(Vector3 targetPos)
     {

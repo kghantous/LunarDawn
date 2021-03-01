@@ -50,5 +50,6 @@ public enum LunarType
     Dark,
     Fairy,
     Cosmic,
-    Sound
+    Sound,
+    Tech
 }

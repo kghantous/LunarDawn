@@ -15,8 +15,8 @@ MonoBehaviour:
   name: 
   Decription: 
   frontsprite: {fileID: 0}
-  backsprite: {fileID: 0}
-  type1: 0
+  backsprite: {fileID: 21300000, guid: 9443e8853f382e74eb23c5d45ece020b, type: 3}
+  type1: 3
   type2: 0
   MaxHP: 0
   Attack: 0
