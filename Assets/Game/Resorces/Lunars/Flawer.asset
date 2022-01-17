@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d02da20aa626f944aa0b0f069ce74e44, type: 3}
+  m_Name: Flawer
+  m_EditorClassIdentifier: Assembly-CSharp::LunarBace
+  name: Flawer
+  description: 
+  frontsprite: {fileID: 21300000, guid: 8d35d7adc2137bb4083e3fe7fbd32a22, type: 3}
+  backsprite: {fileID: 21300000, guid: 288767d4641b67f4b8308958d76ee012, type: 3}
+  type1: 2
+  type2: 5
+  MaxHP: 45
+  Attack: 65
+  Defence: 40
+  SpAttack: 50
+  SpDefence: 42
+  Speed: 83
+  learnableMoves:
+  - moveBase: {fileID: 11400000, guid: 691e48ee73e6a4343bb383dd586744a7, type: 2}
+    level: 1
+  - moveBase: {fileID: 11400000, guid: 8d3aa756ed9994a4d921ebaf1b3fe0f8, type: 2}
+    level: 4
+  - moveBase: {fileID: 11400000, guid: 4baff3a75567c7549a868e2818d9c340, type: 2}
+    level: 7
+  - moveBase: {fileID: 11400000, guid: cf29cd578c1fa634c90c5069eaebf0c0, type: 2}
+    level: 10

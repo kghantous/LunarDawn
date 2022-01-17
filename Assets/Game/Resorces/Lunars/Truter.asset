@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d02da20aa626f944aa0b0f069ce74e44, type: 3}
+  m_Name: Truter
+  m_EditorClassIdentifier: Assembly-CSharp::LunarBace
+  name: Truter
+  description: 
+  frontsprite: {fileID: 21300000, guid: ff881ea6c76803b45a62a258feaae86a, type: 3}
+  backsprite: {fileID: 21300000, guid: 5d172dbbb3e9a0646af98c8b7f178c8a, type: 3}
+  type1: 3
+  type2: 0
+  MaxHP: 65
+  Attack: 38
+  Defence: 60
+  SpAttack: 55
+  SpDefence: 60
+  Speed: 65
+  learnableMoves:
+  - moveBase: {fileID: 11400000, guid: 847815dbfcd60aa4793639c37f0ef9d3, type: 2}
+    level: 1
+  - moveBase: {fileID: 11400000, guid: 39062d5dee1e4e248b919a121a52cf5a, type: 2}
+    level: 4
+  - moveBase: {fileID: 11400000, guid: 85bfe26d61f8e174bbeabe907045d885, type: 2}
+    level: 7

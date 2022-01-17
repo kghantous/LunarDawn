@@ -1,15 +1,14 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
-using System.IO;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "Lunar", menuName = "Lunar/Create new Lunar")]
-public class LunarBace : ScriptableObject
+[CreateAssetMenu(fileName = "Lunar", menuName = "Lunar/New Lunar")]
+public class LunarBase : ScriptableObject
 {
    [SerializeField] string name;
 
     [TextArea]
-    [SerializeField] string Decription;
+    [SerializeField] string description;
 
 
     [SerializeField] Sprite frontsprite;
@@ -19,14 +18,116 @@ public class LunarBace : ScriptableObject
     [SerializeField] LunarType type2;
 
     //Bace Stats
-    [SerializeField] int MaxHP;
-    [SerializeField] int Attack;
-    [SerializeField] int Defence;
-    [SerializeField] int SpAttack;
-    [SerializeField] int SpDefence;
-    [SerializeField] int Speed;
+    [SerializeField] int maxHP;
+    [SerializeField] int attack;
+    [SerializeField] int defense;
+    [SerializeField] int spAttack;
+    [SerializeField] int spDefense;
+    [SerializeField] int speed;
+
+    [SerializeField] List<LearnableMove> learnableMoves;
+
+
+    
+
+    public string Name
+    {
+        get { return name;  }
+    
+    }
+
+  
+    public string Description
+    {
+        get { return description; }
+
+    }
+
+    public Sprite Frontsprite
+    {
+        get { return frontsprite; }
+
+    }
+
+    public Sprite Backsprite
+    {
+        get { return backsprite; }
+
+    }
+
+
+    public LunarType Type1
+    {
+        get { return type1; }
+
+    }
+
+
+    public LunarType Type2
+    {
+        get { return type2; }
+
+    }
+
+
+    public int MaxHP
+    {
+        get { return maxHP; }
+
+    }
+
+    public int Attack
+    {
+        get { return attack; }
+
+    }
+
+    public int Defense
+    {
+        get { return defense; }
+
+    }
+
+    public int SpAttack
+    {
+        get { return spAttack; }
+
+    }
+
+    public int SpDefense
+    {
+        get { return spDefense; }
+
+    }
+
+    public int Speed
+    {
+        get { return speed; }
+
+    }
 }
 
+[System.Serializable]
+public class LearnableMove
+{
+    [SerializeField] Movebase moveBase;
+    [SerializeField] int level;
+
+    public Movebase Base
+    {
+        get { return moveBase; }
+    }
+
+    public int Level
+    {
+        get { return level; }
+    }
+
+    public List<LearnableMove> LearnableMoves
+    {
+        get { return LearnableMoves; }
+    }
+}
 
 public enum LunarType
 {
